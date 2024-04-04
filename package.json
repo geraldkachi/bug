@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "npx tailwindcss -i ./src/index.css -o ./dist/output.css --start"
+    "start": "node init && npx tailwindcss -i ./src/index.css -o ./dist/output.css --start"
   },
   "keywords": [],
   "author": "jeff king",
